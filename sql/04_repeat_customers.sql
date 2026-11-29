@@ -1,4 +1,4 @@
--- Q4: Repeat Customer Revenue Share
+-- Q4: How much revenue comes from repeat customers?
 -- Dataset: Brazilian E-Commerce (Olist)
 
 WITH customer_orders AS (

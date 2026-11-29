@@ -1,4 +1,4 @@
--- Q1: Monthly Revenue Trend with Month-over-Month Growth Rate
+-- Q1: How did monthly revenue grow, and is it still growing?
 -- Dataset: Brazilian E-Commerce (Olist)
 
 WITH total_price_and_freight AS

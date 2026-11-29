@@ -1,4 +1,4 @@
--- Q5: Product Category Profitability vs. Complaint Rate
+-- Q5: Does revenue predict how often a product category gets complaints?
 -- Dataset: Brazilian E-Commerce (Olist)
 
 WITH product_category_revenue AS(

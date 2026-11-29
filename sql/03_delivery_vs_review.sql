@@ -1,4 +1,4 @@
--- Q3: Delivery Time Impact on Review Score
+-- Q3: Does delivery time affect review score?
 -- Dataset: Brazilian E-Commerce (Olist)
 
 SELECT
