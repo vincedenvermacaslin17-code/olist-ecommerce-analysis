@@ -15,10 +15,12 @@ MySQL (cleaning + analysis) and Python — pandas, matplotlib (validation + char
 
 ## Findings
 ### Q4
-- A repeat customer is a customer with 2 or more delivered orders
+- A repeat customer is a customer with 2 or more delivered orders.
 - One-time customers bring in 94.4% of delivered revenue, repeat only 5.6%.
-- Olist doesn't depend on returning customers
-- There is a massive percentage gap between the two customer types (one-time and repeat customer) but that does not consider how many customers are in each group.
+- Repeat customers are only 3% of customers.
+- Each repeat customer is worth about two one-time customers: 309 BRL vs 161 BRL per customer.
+- Repeat customers spend less per order with a revenue per order of 146 BRL compared to 161 BRL of one-time customers.
+- Olist could test a discount coupon for the second order, sent after the first delivery, and measure whether the repeat rate rises above 3%.
 
 ### Q5
 - The finding is based on 62 categories with at least 30 delivered orders. A complaint is a review score of 2 or lower.

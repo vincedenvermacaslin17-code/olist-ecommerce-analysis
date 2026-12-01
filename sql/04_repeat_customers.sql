@@ -13,11 +13,13 @@ WITH customer_orders AS (
     GROUP BY customer_unique_id
 )
 SELECT
-CASE 
-	WHEN order_count = 1 THEN 'one-time_customer' 
-	ELSE 'repeat_customer' 
-END AS customer_type,    
-ROUND(SUM(revenue), 2) AS revenue
+	CASE 
+		WHEN order_count = 1 THEN 'one-time_customer' 
+		ELSE 'repeat_customer' 
+	END AS customer_type,
+	COUNT(customer_unique_id) AS customer_count, 
+	ROUND(SUM(revenue), 2) AS revenue,
+    ROUND(SUM(revenue)/SUM(order_count), 2) AS revenue_per_order
 FROM customer_orders
 GROUP BY customer_type;
 
@@ -27,9 +29,4 @@ FROM order_items
 JOIN orders ON orders.order_id = order_items.order_id
 WHERE order_status = 'delivered'
 ;
-
--- percentages (calculated manually):
--- repeat:   (864187.46  / 15,419,773.75) * 100 = 5.60%
--- one-time: (14555586.29 / 15,419,773.75) * 100 = 94.40%
-
 
