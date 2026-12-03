@@ -14,6 +14,13 @@ Analysis of sales data from Olist, a Brazilian e-commerce marketplace, using SQL
 MySQL (cleaning + analysis) and Python — pandas, matplotlib (validation + charts)
 
 ## Findings
+### Q2 Do high-revenue sellers get better reviews?
+- The 2,965 sellers are split into 3 tiers by delivered revenue: high = the top quarter, medium = the middle half, low = the bottom quarter.
+- No, high-revenue sellers have the lowest score: 4.13.
+- All tiers are above 4: medium 4.21, low 4.16, high 4.13.
+- The range is tight: only 0.08 between the highest and lowest which means they have almost the same average review scores and revenue tier barely affects review score. 
+- Note that each seller counts equally in the tier average, so a seller with only one review has the same weight as a seller with hundreds of reviews.
+
 ### Q3 Does delivery time affect review score?
 - Delivery time is the average delivery days for each review score.
 - Orders with lower scores had longer delivery times on average: 20.85 days in review score of 1 in comparison to review score of 5 which delivery days are 10.22 in average, it was about twice as long.
