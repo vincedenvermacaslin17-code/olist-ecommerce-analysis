@@ -14,6 +14,13 @@ Analysis of sales data from Olist, a Brazilian e-commerce marketplace, using SQL
 MySQL (cleaning + analysis) and Python — pandas, matplotlib (validation + charts)
 
 ## Findings
+### Q1 How did monthly revenue grow, and is it still growing?
+- Revenue is the price and freight of the delivered orders per month in BRL.
+- No, it levelled off in 2018.
+- Revenue grew from 127,482.37 BRL in January 2017 to a peak of 1,153,364.20 BRL in November 2017, about 9× higher.
+- From January to August 2018, monthly revenue stayed between 0.97M and 1.13M BRL.
+- The November peak might be Black Friday, but untested.
+
 ### Q2 Do high-revenue sellers get better reviews?
 - The 2,965 sellers are split into 3 tiers by delivered revenue: high = the top quarter, medium = the middle half, low = the bottom quarter.
 - No, high-revenue sellers have the lowest score: 4.13.
@@ -37,14 +44,18 @@ MySQL (cleaning + analysis) and Python — pandas, matplotlib (validation + char
 
 ### Q5 Does revenue predict how often a product category gets complaints?
 - The finding is based on 62 categories with at least 30 delivered orders. A complaint is a review score of 2 or lower.
+- Complaint rate uses only orders with a review and revenue uses all the delivered orders.
 - The correlation between revenue and complaint rate is 0.048, which means revenue doesn't predict complaint rate. 
 - Categories with high revenue do not have a lower complaint rate. 
 - The data shows only revenue, not profit, because it has no data on sellers' costs. 
 
+## Limitations
+- 2016 is excluded from Q1 because it only contains 3 months and November is missing.
+- August 2018 may be undercounted. The data ends in early September 2018, so some late-August orders may not have been delivered yet.
+- Q5 leaves out 1,382 uncategorised orders (no product category).
 
 ## Data
 Olist dataset on Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
-## Status
-Work in progress — findings write-up coming.
+
 
